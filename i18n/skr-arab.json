@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"useresource-desc": "`<usescript>` تے `<usestyle>` ٹیگ شامل کریندا ہے جیہڑے MediaWiki ناں تھاں وچ JavaScript تے CSS کوں ہر صفحے دی بنیاد تے لوڈ کرݨ ݙیندے ہن۔",
+	"useresource-empty-src": "<code>src</code> خاصیت خالی کائنی ہووݨی چاہیدی۔",
+	"useresource-invalid-title": "<code>src</code> خاصیت درست عنوان ہووݨا چاہیدا ہے۔",
+	"useresource-invalid-namespace": "صفحہ [[:$1]] ناں تھاں $2 وچ ہووݨا چاہیدا ہے۔",
+	"useresource-no-content": "صفحے [[:$1]] وچ کوئی مواد کائنی ہے۔",
+	"useresource-invalid-content": "صفحے [[:$1]] دا مواد ماڈل $2 ہووݨا چاہیدا ہے، موجودہ مواد ماڈل $3 ہے۔",
+	"useresource-error-category": "UseResource خرابیاں آلے صفحے"
+}
